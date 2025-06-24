@@ -1,5 +1,3 @@
-README.txt:
-
 Hey, thanks for using this easy script, i made this script so you dont have to manually download your whole playlist track by track, thanks to yt-dlp it is easy so i automated it
 
 first of all, download the latest version of python:
