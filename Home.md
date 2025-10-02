@@ -18,7 +18,38 @@ python -m pip install yt-dlp
 
 -----------------------------
 
-wait for it to download, once it finished you are all set, open the downloaded folder and run the downloader script and paste in the song or playlist from *YOUTUBE* that you want to download, then just follow along with the script!
+then install ffmpeg
+
+-----------------------------
+
+https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip
+
+-----------------------------
+
+create a folder in C:\ (eg: C:\ffmpeg\
+
+------------------------------
+
+extract the downloaded zip here and unzip it
+
+------------------------------
+
+press the windows button and type in "enviroment variables" and click the first option
+
+------------------------------
+
+under either user (the top option) or system (the bottom option) click on the path option, click edit, click new, and name it C:\ffmpeg\bin then click OK
+
+------------------------------
+
+close the window and open cmd, type in ffmpeg -version , if it responds, you did it
+
+
+After this is done, run the setup.bat script in the music downloader folder, and after it finished youre ready to use the downloader!
+
+
+Open the downloader script, choose your preferred options, and finally paste in the link of the video you want downloaded!
+
 
 yt-dlp saves the videos in (C:\Users\User), then the script moves every mp4 file to the selected directory, this is kind of janky but the script breaks otherwise, so make sure you dont have mp4 files in this location!
 
